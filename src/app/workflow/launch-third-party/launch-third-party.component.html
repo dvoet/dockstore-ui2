@@ -101,6 +101,18 @@
               data-cy="nhlbiLaunchWith"
               ><span>NHLBI BioData Catalyst®</span></a
             >
+            <a
+              mat-stroked-button
+              class="launch-with-button"
+              [matTooltip]="nucleicaiToolTip$ | async"
+              matTooltipPosition="left"
+              target="_blank"
+              rel="noopener"
+              [disabled]="disableTerraPlatform$ | async"
+              [attr.href]="config.NUCLEICAI_IMPORT_URL + '/' + workflow?.full_workflow_path + ':' + selectedVersion?.name"
+              data-cy="nucleicaiLaunchWith"
+              ><img class="partner-launch" src="../assets/images/thirdparty/nucleicai-logo.svg" alt="NucleicAI launch with logo"
+            /></a>
           </div>
           <ng-template #oldWdlLaunch>
             <div fxLayout="column" fxLayoutAlign="space-between center" fxLayoutGap="0.625rem">
@@ -177,6 +189,18 @@
                 data-cy="nhlbiLaunchWith"
                 >NHLBI BioData Catalyst®</a
               >
+              <a
+                mat-stroked-button
+                class="launch-with-button"
+                [matTooltip]="nucleicaiToolTip$ | async"
+                matTooltipPosition="left"
+                target="_blank"
+                rel="noopener"
+                [disabled]="disableTerraPlatform$ | async"
+                [attr.href]="config.NUCLEICAI_IMPORT_URL + '/' + workflow?.full_workflow_path + ':' + selectedVersion?.name"
+                data-cy="nucleicaiLaunchWith"
+                ><img class="partner-launch" src="../assets/images/thirdparty/nucleicai-logo.svg" alt="NucleicAI launch with logo"
+              /></a>
             </div>
           </ng-template>
         </div>

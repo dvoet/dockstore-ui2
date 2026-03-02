@@ -43,6 +43,7 @@ export class Dockstore {
   static CAVATICA_IMPORT_URL = 'https://cavatica.sbgenomics.com/integration/trs/import';
   static SEQERA_IMPORT_URL = 'https://cloud.seqera.io/quicklaunch?pipeline=';
   static ELWAZI_IMPORT_URL = 'https://elwazi.terra.bio/#import-tool/dockstore';
+  static NUCLEICAI_IMPORT_URL = 'https://app.platform.nucleicai.com/#dockstore-import/dockstore';
   static COLAB_IMPORT_URL = 'https://colab.research.google.com/github/';
   static MYBINDER_IMPORT_URL = 'https://mybinder.org/v2/gh/';
   static GITHUB_CODESPACES_IMPORT_URL = 'https://github.com/codespaces/new';
